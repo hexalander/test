@@ -1,0 +1,23 @@
+SISTEMI E RETI - LABORATORIO - ASM X8086 - PROF. CAROTTA - 2026
+
+Scrivere un programma in linguaggio Assembly x86 che gestisca una sequenza di caratteri inseriti dall'utente.
+
+INPUT: 
+- Il programma deve richiedere all'utente l'inserimento da tastiera di massimo 20 caratteri maiuscoli. 
+- Tali caratteri devono essere memorizzati in un array (vettore) di nome v.
+- se il carattere inserito è un asterisco '*' si passa direttamente al punto successivo
+
+STAMPA INVERSA: 
+- Visualizzare a video i caratteri inseriti procedendo dall'ultimo verso il primo 
+(ordine inverso rispetto all'inserimento). 
+
+ANALISI: 
+Scorrere l'array e, per ogni carattere:
+- Stampare a video la lettera 'V' se il carattere è una vocale (A, E, I, O, U).
+- Stampare a video la lettera 'C' se il carattere è una consonante.
+
+ASCII: 
+Scorrere nuovamente l'array e analizzare il valore numerico (ASCII) di ogni carattere:
+- Stampare 'P' se il codice ASCII del carattere è un numero pari.
+- Stampare 'D' se il codice ASCII del carattere è un numero dispari.
+- crea un secondo Arrai di nome v2, in cui inserisci solamente i caratteri ASCII del primo array multipli di 5

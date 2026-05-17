@@ -1,0 +1,21 @@
+SISTEMI & RETI - LABORATORIO - RETI CS - PROF. CAROTTA - 2026
+
+Importare la macchina Server e la macchina client in Oracle VirtualBox. 
+Esegui le seguenti operazioni ed inserisci sotto ad ognuna di esse gli screenshot (win+shift+s) che ne dimostrino l’esatto svolgimento. 
+
+1. [1p] Impostare il nome del Server a “COGNOMESERVER”
+2. [1p] Impostare il nome del Client a “NOMECLIENT” 
+3. [1p] Impostare il seguente indirizzo ip sul server: 192.168.N.100/24 
+4. [1p] Impostare il seguente indirizzo ip sul client: 192.168.N.1/24 
+5. [1p] Far comunicare reciprocamente le due macchine (ping) 
+6. [2p] Installare l’Active Directory sul server e creare un Dominio di nome “HOUSE.LAN” 
+7. [1p] Installare il servizio DNS 
+8. [2p] Inserire il client nel dominio “HOUSE.LAN” 
+9. [1p] Creare il gruppo “FRIENDS” 
+10. [1p] Creare l’ utente “BOY” ed inserirlo nel gruppo SIMPATICI
+11. [2p] Creare una cartella “DATA” sul Server e condividila in lettura/scrittura a BOY, accedere al Client con utente BOY e accedere alla cartella DATI creandoci dentro il file GOOD.TXT 
+12. [2p] Modificare l'orario di accesso per BOY impostandolo dalle 14:00 alle 18:00 e dimostrare che non permette l'accesso alla rete. 
+13. [2p] Creare l’utente “GIRL”  e dimostrare di avergli connesso una Home Directory con la lettera X: sul server
+       
+       
+Voto: punti/1.8 (18 punti) 
